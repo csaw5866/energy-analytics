@@ -1,0 +1,29 @@
+# Core Data Processing
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+
+# Database & SQL
+duckdb>=0.10.0
+sqlalchemy>=2.0.0
+
+# Visualization & Dashboard
+streamlit>=1.30.0
+plotly>=5.18.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Utilities
+pyyaml>=6.0
+python-dotenv>=1.0.0
+faker>=22.0.0
+
+# Logging
+loguru>=0.7.0
+
+# Date handling
+python-dateutil>=2.8.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0

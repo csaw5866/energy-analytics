@@ -1,0 +1,104 @@
+# Enovos Energy Sales Intelligence Platform - Configuration
+
+project:
+  name: "Energy Sales Intelligence & Governance Platform"
+  version: "1.0.0"
+  description: "Production-ready analytics platform for energy transition optimization"
+
+paths:
+  data_raw: "data/raw"
+  data_cleaned: "data/cleaned"
+  data_curated: "data/curated"
+  logs: "logs"
+  
+database:
+  path: "data/analytics.db"
+  type: "duckdb"
+
+data_generation:
+  num_customers: 15000
+  start_date: "2021-01-01"
+  end_date: "2025-12-31"
+  seed: 42
+  
+  # Luxembourg regions for realistic location data
+  regions:
+    - "Luxembourg City"
+    - "Esch-sur-Alzette"
+    - "Differdange"
+    - "Dudelange"
+    - "Ettelbruck"
+    - "Diekirch"
+    - "Wiltz"
+    - "Remich"
+    - "Grevenmacher"
+    - "Echternach"
+
+customer_segments:
+  residential:
+    ratio: 0.70
+    avg_consumption_kwh: 3500
+  sme:
+    ratio: 0.25
+    avg_consumption_kwh: 45000
+  industrial:
+    ratio: 0.05
+    avg_consumption_kwh: 850000
+
+energy_products:
+  standard_electricity:
+    base_price_eur_kwh: 0.25
+    renewable_ratio: 0.30
+  green_electricity:
+    base_price_eur_kwh: 0.28
+    renewable_ratio: 1.00
+  standard_gas:
+    base_price_eur_kwh: 0.08
+    renewable_ratio: 0.05
+  biogas:
+    base_price_eur_kwh: 0.10
+    renewable_ratio: 1.00
+
+governance:
+  data_retention_days: 2555  # 7 years for compliance
+  pii_fields:
+    - "customer_name"
+    - "email"
+    - "phone"
+    - "address"
+  sensitivity_levels:
+    - "public"
+    - "internal"
+    - "confidential"
+    - "restricted"
+  
+  gdpr_consent_required: true
+  audit_logging: true
+
+data_quality:
+  # Intentional quality issues for demonstration
+  missing_value_ratio: 0.03
+  duplicate_ratio: 0.02
+  outlier_ratio: 0.01
+  
+  quality_thresholds:
+    completeness: 0.95
+    accuracy: 0.98
+    consistency: 0.97
+    timeliness: 0.99
+
+analytics:
+  churn_threshold_months: 3
+  high_value_customer_threshold_eur: 5000
+  segmentation_features:
+    - "total_consumption_kwh"
+    - "avg_monthly_spend"
+    - "renewable_ratio"
+    - "tenure_months"
+    - "product_count"
+
+dashboard:
+  title: "Enovos Energy Sales Intelligence Dashboard"
+  port: 8501
+  theme: "light"
+  refresh_interval_seconds: 300

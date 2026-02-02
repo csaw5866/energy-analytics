@@ -1,0 +1,144 @@
+{
+  "execution_timestamp": "2026-02-02T16:50:18.330964",
+  "gdpr_compliance": {
+    "total_customers": 15000,
+    "gdpr_consent_count": 14236,
+    "gdpr_consent_rate": 0.949,
+    "marketing_consent_count": 8975,
+    "marketing_consent_rate": 0.598,
+    "customers_without_consent": 764,
+    "records_exceeding_retention": 0,
+    "compliance_status": "COMPLIANT",
+    "check_timestamp": "2026-02-02T16:50:18.342759"
+  },
+  "data_quality": {
+    "customers": {
+      "dataset_name": "customers",
+      "total_records": 15000,
+      "total_cells": 210000,
+      "missing_cells": 2737,
+      "duplicate_records": 0,
+      "completeness_score": 0.987,
+      "completeness_threshold": 0.95,
+      "completeness_status": "PASS",
+      "uniqueness_score": 1.0,
+      "consistency_score": 1.0,
+      "consistency_threshold": 0.97,
+      "consistency_status": "PASS",
+      "timeliness_score": 1.0,
+      "timeliness_threshold": 0.99,
+      "timeliness_status": "PASS",
+      "overall_quality_score": 0.9967,
+      "quality_status": "EXCELLENT",
+      "assessment_timestamp": "2026-02-02T16:50:18.410643"
+    },
+    "consumption": {
+      "dataset_name": "consumption",
+      "total_records": 455771,
+      "total_cells": 4557710,
+      "missing_cells": 0,
+      "duplicate_records": 0,
+      "completeness_score": 1.0,
+      "completeness_threshold": 0.95,
+      "completeness_status": "PASS",
+      "uniqueness_score": 1.0,
+      "consistency_score": 1.0,
+      "consistency_threshold": 0.97,
+      "consistency_status": "PASS",
+      "timeliness_score": 1.0,
+      "timeliness_threshold": 0.99,
+      "timeliness_status": "PASS",
+      "overall_quality_score": 1.0,
+      "quality_status": "EXCELLENT",
+      "assessment_timestamp": "2026-02-02T16:50:19.037134"
+    },
+    "sales": {
+      "dataset_name": "sales",
+      "total_records": 15000,
+      "total_cells": 270000,
+      "missing_cells": 1656,
+      "duplicate_records": 0,
+      "completeness_score": 0.9939,
+      "completeness_threshold": 0.95,
+      "completeness_status": "PASS",
+      "uniqueness_score": 1.0,
+      "consistency_score": 1.0,
+      "consistency_threshold": 0.97,
+      "consistency_status": "PASS",
+      "timeliness_score": 1.0,
+      "timeliness_threshold": 0.99,
+      "timeliness_status": "PASS",
+      "overall_quality_score": 0.9985,
+      "quality_status": "EXCELLENT",
+      "assessment_timestamp": "2026-02-02T16:50:19.092496"
+    },
+    "governance": {
+      "dataset_name": "governance",
+      "total_records": 3,
+      "total_cells": 69,
+      "missing_cells": 0,
+      "duplicate_records": 0,
+      "completeness_score": 1.0,
+      "completeness_threshold": 0.95,
+      "completeness_status": "PASS",
+      "uniqueness_score": 1.0,
+      "consistency_score": 1.0,
+      "consistency_threshold": 0.97,
+      "consistency_status": "PASS",
+      "timeliness_score": 1.0,
+      "timeliness_threshold": 0.99,
+      "timeliness_status": "PASS",
+      "overall_quality_score": 1.0,
+      "quality_status": "EXCELLENT",
+      "assessment_timestamp": "2026-02-02T16:50:19.105369"
+    }
+  },
+  "sensitivity_classification": {
+    "customers": "Confidential",
+    "consumption": "Internal",
+    "sales": "Confidential",
+    "governance": "Public"
+  },
+  "audit_log": [
+    {
+      "timestamp": "2026-02-02T16:50:18.343076",
+      "action": "GDPR_COMPLIANCE_CHECK",
+      "details": "{\"total_customers\": 15000, \"gdpr_consent_count\": 14236, \"gdpr_consent_rate\": 0.949, \"marketing_consent_count\": 8975, \"marketing_consent_rate\": 0.598, \"customers_without_consent\": 764, \"records_exceeding_retention\": 0, \"compliance_status\": \"COMPLIANT\", \"check_timestamp\": \"2026-02-02T16:50:18.342759\"}",
+      "affected_records": 15000,
+      "user": "system",
+      "system": "enovos_analytics_platform"
+    },
+    {
+      "timestamp": "2026-02-02T16:50:18.411337",
+      "action": "DATA_QUALITY_ASSESSMENT",
+      "details": "customers: Quality=99.7%",
+      "affected_records": 15000,
+      "user": "system",
+      "system": "enovos_analytics_platform"
+    },
+    {
+      "timestamp": "2026-02-02T16:50:19.037734",
+      "action": "DATA_QUALITY_ASSESSMENT",
+      "details": "consumption: Quality=100.0%",
+      "affected_records": 455771,
+      "user": "system",
+      "system": "enovos_analytics_platform"
+    },
+    {
+      "timestamp": "2026-02-02T16:50:19.093204",
+      "action": "DATA_QUALITY_ASSESSMENT",
+      "details": "sales: Quality=99.8%",
+      "affected_records": 15000,
+      "user": "system",
+      "system": "enovos_analytics_platform"
+    },
+    {
+      "timestamp": "2026-02-02T16:50:19.106081",
+      "action": "DATA_QUALITY_ASSESSMENT",
+      "details": "governance: Quality=100.0%",
+      "affected_records": 3,
+      "user": "system",
+      "system": "enovos_analytics_platform"
+    }
+  ]
+}
