@@ -26,7 +26,6 @@ A comprehensive data analytics system designed for energy companies like Enovos,
 - [Skills Demonstrated](#-skills-demonstrated)
 - [Technology Stack](#-technology-stack)
 - [Future Enhancements](#-future-enhancements)
-- [Contact](#-contact)
 
 ---
 
