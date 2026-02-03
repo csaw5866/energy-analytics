@@ -1,4 +1,4 @@
-# Quick Start Guide - Enovos Energy Sales Intelligence Platform
+# Quick Start Guide - Energy Sales Intelligence Platform
 
 ## 5-Minute Setup
 
