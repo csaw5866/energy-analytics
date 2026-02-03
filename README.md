@@ -25,7 +25,6 @@ A comprehensive data analytics system designed for energy companies like Enovos,
 - [Dashboard Screenshots](#-dashboard-screenshots)
 - [Skills Demonstrated](#-skills-demonstrated)
 - [Technology Stack](#-technology-stack)
-- [Future Enhancements](#-future-enhancements)
 
 ---
 
@@ -517,36 +516,3 @@ Every data operation is logged with:
 2. **Streamlit over Flask**: Rapid development, built-in interactivity, data science focus
 3. **Plotly over Matplotlib**: Modern, interactive, web-ready visualizations
 4. **Pandas over Spark**: Appropriate scale (15K-500K records), simpler architecture
-
----
-
-## 🔮 Future Enhancements
-
-### Phase 2 Additions
-
-1. **Advanced ML Models**
-   - XGBoost/LightGBM for churn prediction
-   - Time series forecasting (Prophet) for demand prediction
-   - Customer Lifetime Value (CLV) prediction
-
-2. **Real-time Processing**
-   - Apache Kafka integration for streaming data
-   - Real-time dashboard updates
-   - Alert system for critical events
-
-3. **External Data Integration**
-   - Weather data for consumption correlation
-   - Energy market prices
-   - Carbon emission tracking
-
-4. **Enhanced Governance**
-   - Data lineage visualization
-   - Automated data quality rules engine
-   - GDPR automated report generation
-
-5. **Deployment**
-   - Docker containerization
-   - Cloud deployment (AWS/Azure)
-   - CI/CD pipeline
-   - API endpoints for integration
-
