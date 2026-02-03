@@ -1,4 +1,4 @@
-# Enovos Energy Sales Intelligence Platform - Configuration
+# Energy Sales Intelligence Platform - Configuration
 
 project:
   name: "Energy Sales Intelligence & Governance Platform"
@@ -98,7 +98,7 @@ analytics:
     - "product_count"
 
 dashboard:
-  title: "Enovos Energy Sales Intelligence Dashboard"
+  title: "Energy Sales Intelligence Dashboard"
   port: 8501
   theme: "light"
   refresh_interval_seconds: 300

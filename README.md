@@ -1,4 +1,4 @@
-# ⚡ Enovos Energy Sales Intelligence & Governance Platform
+# ⚡ Energy Sales Intelligence & Governance Platform
 
 > **Production-Ready Data Analytics Platform for Energy Transition Optimization**
 
@@ -46,7 +46,7 @@ This project implements a **complete analytics solution** that addresses real-wo
 
 ## 💼 Business Value
 
-### For Enovos / Energy Companies
+### For Energy Companies
 
 - **€83M+ Potential Revenue** from identified sales opportunities
 - **94.9% GDPR Compliance Rate** with automated monitoring
@@ -56,7 +56,7 @@ This project implements a **complete analytics solution** that addresses real-wo
 
 ### For Data Analyst Role Alignment
 
-This project directly demonstrates competencies required for **Enovos Data Analyst** positions:
+This project directly demonstrates competencies required for ** Data Analyst** positions:
 
 ✅ **Data Analysis**: Advanced customer segmentation, churn modeling, opportunity scoring  
 ✅ **Data Engineering**: ETL pipelines, data quality management, database design  
@@ -221,9 +221,9 @@ The dashboard will open automatically at `http://localhost:8501`
 
 **Data Generation**
 ```python
-from src.data_generation.generate_data import EnovosDataGenerator
+from src.data_generation.generate_data import EnergyDataGenerator
 
-generator = EnovosDataGenerator()
+generator = EnergyDataGenerator()
 datasets = generator.generate_all_datasets(save_to_disk=True)
 ```
 
@@ -551,60 +551,3 @@ Every data operation is logged with:
    - CI/CD pipeline
    - API endpoints for integration
 
----
-
-## 📝 CV Bullet Points
-
-Perfect for your resume/CV when applying to Enovos or similar roles:
-
-```
-• Designed and implemented production-ready energy sales intelligence platform
-  processing 450K+ consumption records across 15,000 customers, achieving 99.7%
-  data quality score and 94.9% GDPR compliance rate
-
-• Built end-to-end ETL data pipeline with three-tier architecture (raw/cleaned/curated)
-  including automated data quality fixes, reducing manual data processing time by 80%
-
-• Developed advanced customer segmentation model using K-Means clustering, identifying
-  €83M+ in sales opportunities across upsell, cross-sell, and green transition initiatives
-
-• Created interactive Streamlit dashboard with 6 analytical views enabling real-time
-  monitoring of renewable energy adoption (68.7%) and customer churn risk (0.5%)
-
-• Implemented comprehensive data governance framework including PII anonymization,
-  audit logging, and automated compliance monitoring aligned with GDPR requirements
-
-• Demonstrated expertise in Python, SQL, Pandas, Scikit-learn, DuckDB, Plotly, and
-  Streamlit within energy sector domain, applying business intelligence to support
-  Luxembourg's energy transition goals
-```
-
----
-
-## 👤 Contact
-
-**Your Name**  
-📧 Email: your.email@example.com  
-💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)  
-🐙 GitHub: [github.com/yourusername](https://github.com/yourusername)
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
----
-
-## 🙏 Acknowledgments
-
-This project was developed as a portfolio demonstration for data analyst positions in the energy sector, specifically tailored to showcase skills relevant to Enovos Luxembourg's energy transition initiatives.
-
-**Technologies**: Python, DuckDB, Streamlit, Plotly, Scikit-learn  
-**Domain**: Energy & Utilities, Sales Analytics, Data Governance  
-**Location**: Luxembourg  
-**Status**: Production-ready, fully functional
-
----
-
-**⚡ Ready to transform energy data into actionable insights!**

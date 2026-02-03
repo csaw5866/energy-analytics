@@ -50,7 +50,7 @@ def load_config(config_path: Path = None) -> Dict[str, Any]:
         Configuration dictionary
     """
     if config_path is None:
-        # From src/utils.py, go up to enovos_project root
+        # From src/utils.py, go up to energy-analytics root
         config_path = Path(__file__).parent.parent / "config" / "config.yaml"
     
     with open(config_path, 'r') as f:
@@ -61,5 +61,5 @@ def load_config(config_path: Path = None) -> Dict[str, Any]:
 
 def get_project_root() -> Path:
     """Get the project root directory"""
-    # From src/utils.py, parent.parent is the project root (enovos_project)
+    # From src/utils.py, parent.parent is the project root (energy-analytics)
     return Path(__file__).parent.parent

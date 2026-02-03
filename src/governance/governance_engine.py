@@ -368,7 +368,7 @@ class DataGovernanceEngine:
             'details': details,
             'affected_records': affected_records,
             'user': 'system',
-            'system': 'enovos_analytics_platform'
+            'system': 'energy_analytics_platform'
         }
         
         self.audit_log.append(event)

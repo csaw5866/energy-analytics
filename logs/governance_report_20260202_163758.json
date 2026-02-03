@@ -106,7 +106,7 @@
       "details": "{\"total_customers\": 15000, \"gdpr_consent_count\": 14236, \"gdpr_consent_rate\": 0.949, \"marketing_consent_count\": 8975, \"marketing_consent_rate\": 0.598, \"customers_without_consent\": 764, \"records_exceeding_retention\": 0, \"compliance_status\": \"COMPLIANT\", \"check_timestamp\": \"2026-02-02T16:37:57.574143\"}",
       "affected_records": 15000,
       "user": "system",
-      "system": "enovos_analytics_platform"
+      "system": "energy_analytics_platform"
     },
     {
       "timestamp": "2026-02-02T16:37:57.642280",
@@ -114,7 +114,7 @@
       "details": "customers: Quality=99.7%",
       "affected_records": 15000,
       "user": "system",
-      "system": "enovos_analytics_platform"
+      "system": "energy_analytics_platform"
     },
     {
       "timestamp": "2026-02-02T16:37:58.325418",
@@ -122,7 +122,7 @@
       "details": "consumption: Quality=100.0%",
       "affected_records": 455771,
       "user": "system",
-      "system": "enovos_analytics_platform"
+      "system": "energy_analytics_platform"
     },
     {
       "timestamp": "2026-02-02T16:37:58.380328",
@@ -130,7 +130,7 @@
       "details": "sales: Quality=99.8%",
       "affected_records": 15000,
       "user": "system",
-      "system": "enovos_analytics_platform"
+      "system": "energy_analytics_platform"
     },
     {
       "timestamp": "2026-02-02T16:37:58.390142",
@@ -138,7 +138,7 @@
       "details": "governance: Quality=100.0%",
       "affected_records": 3,
       "user": "system",
-      "system": "enovos_analytics_platform"
+      "system": "energy_analytics_platform"
     }
   ]
 }
